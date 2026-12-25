@@ -20,7 +20,7 @@ A comprehensive **Power BI** report analyzing the Danish housing market — cove
 ![Sales Performance](images/01-sales-performance-overview.jpg)
 
 **Key Visuals:**
-- **Sales by Region** (Funnel chart)
+- **Sales by Region** 
   - Zealand → **95bn**
   - Jutland → **81bn**
   - Fyn & islands → **15bn**
