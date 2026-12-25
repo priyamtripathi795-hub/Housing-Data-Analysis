@@ -57,14 +57,7 @@ A comprehensive **Power BI** report analyzing the Danish housing market — cove
 | `Median Sales price`      | Median of purchase prices                        |
 | `Last 12 Month Sales`     | Rolling 12-month sales                           |
 | `Unit sold in late...`    | Units sold in recent periods                     |
-| `year on year sales`      | Year-over-year sales growth                      |
-
----
-
-## 🗂️ Data Model – Housing Data Fields
-
-![Housing Data Fields](images/05-housing-data-fields-1.jpg)
-![Housing Data Fields Continued](images/06-housing-data-fields-2.jpg)
+| `year on year sales`      | Year-over-year sales growth                     
 
 **Main Columns:**
 | Category          | Fields                                                                 |
@@ -96,43 +89,6 @@ All data cleaning was done in **Power BI using Power Query**.
 - **Power Query** (data cleaning & transformation)
 - **DAX** (measures)
 
----
-
-## 📂 Repository Structure
-
-```
-Danish-Housing-Sales-Performance/
-├── images/
-│   ├── 00-house-market-overview.jpg
-│   ├── 01-sales-performance-overview.jpg
-│   ├── 03-house-type-analysis.jpg
-│   ├── 04-measures-table.jpg
-│   ├── 05-housing-data-fields-1.jpg
-│   └── 06-housing-data-fields-2.jpg
-├── README.md
-├── LICENSE
-└── .gitignore
-```
-
----
-
-## 🚀 How to Use
-
-1. Create a new repository on GitHub
-2. Upload all files from this folder
-3. Open the `.pbix` file in Power BI Desktop (if you add it later)
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Danish Housing Market Dashboard"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/Danish-Housing-Sales-Performance.git
-git push -u origin main
-```
-
----
-
 ## 📌 Key Insights
 
 - **Zealand** dominates total sales volume (~95bn)
@@ -146,12 +102,6 @@ git push -u origin main
 
 ## ✍️ Author
 
+Priyam Tripathi \ Aspiring Data Analyst
+
 Created as a Power BI portfolio project analyzing the Danish housing market.
-
-Feel free to ⭐ star and fork this repository!
-
----
-
-## 📄 License
-
-This project is open source under the [MIT License](LICENSE).
